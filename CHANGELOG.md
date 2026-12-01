@@ -4,6 +4,33 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
+## 1.10.0 (build 69) — 1 December 2026
+
+If you read with MyBible, you can now bring your Bibles into Anchor
+Word. Everything else here comes with the update, with nothing to set
+up.
+
+- **Import your MyBible Bibles.** Add a translation, import a file,
+  and pick the MyBible module or the zip it came in. The words of
+  Jesus in red, headings, psalm titles, footnotes and Strong's
+  numbers come with it, wherever the module has them.
+- **Big MySword and e-Sword modules import.** Modules over 60 MB used
+  to be turned away. Now they come in: a 194 MB commentary takes
+  about a minute.
+- **Margin notes in the King James.** The King James that comes with
+  the app now has its translators' margin notes, nearly 7,000 of
+  them. Tap the small dagger in the text to read one. There's nothing
+  to download.
+- **Room to choose a book.** The passage picker now opens with the
+  keyboard down, so you see about seven books instead of two, and it
+  opens on the testament you're reading. Tap the field when you want
+  to type a reference.
+- **A file that can't be imported says why.** The reason used to
+  flash past at the bottom of the screen. Now it stays on the Import
+  page beside the file, with a way to choose another.
+- **Privacy policy.** I've updated it to cover the new feedback page
+  on anchorword.app. The app collects nothing new.
+
 ## 1.9.0 (build 68) — 26 November 2026
 
 More room for the text on small phones, long notes that open in

@@ -4,6 +4,29 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
+## 1.11.0 (build 70) — 3 December 2026
+
+If you keep highlights, you can now read each one in full, in any of
+your Bibles, without leaving your list. Everything else here comes with
+the update, with nothing to set up.
+
+- **Read a highlight without leaving the list.** Tap a highlight in
+  Library and the whole passage opens over the list, instead of taking
+  you to the reader. Tap Read in context for the chapter around it, and
+  Back brings you to the list where you left it.
+- **See the same verses in another Bible.** Tap the Bible's name at the
+  top of that sheet, such as KJV, and pick another you have. Your
+  reading Bible stays as it was. It works for the verses a note is
+  attached to and for references in notes too.
+- **Even space between verses.** The gap between verses is now half a
+  line at every text size. Small text sat almost a line apart before,
+  and large text crowded together.
+- **The margin line stays while you scroll.** When you jump to a
+  passage, the red line marking it now stays as you scroll through it,
+  until you tap a verse outside it.
+- **Importing your own ASV works.** It used to be refused as "already
+  American Standard Version", even with no ASV on the phone.
+
 ## 1.10.0 (build 69) — 1 December 2026
 
 If you read with MyBible, you can now bring your Bibles into Anchor

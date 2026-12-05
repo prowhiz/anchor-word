@@ -4,7 +4,7 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.11.0 (build 71) — 5 December 2026
+## 1.11.0 (build 72) — 5 December 2026
 
 If you've imported Bibles or commentaries, you can now keep them as
 files, so a new phone or a reinstall no longer loses them. If you keep

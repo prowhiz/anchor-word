@@ -4,20 +4,35 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.11.0 (build 70) — 3 December 2026
+## 1.11.0 (build 71) — 5 December 2026
 
-If you keep highlights, you can now read each one in full, in any of
-your Bibles, without leaving your list. Everything else here comes with
-the update, with nothing to set up.
+If you've imported Bibles or commentaries, you can now keep them as
+files, so a new phone or a reinstall no longer loses them. If you keep
+highlights, you can read each one in full without leaving your list.
+Everything here comes with the update, with nothing to set up.
 
+- **Keep your imported Bibles and commentaries.** The app kept no copy
+  of the file an import came from, so uninstalling lost it for good.
+  Now open an imported Bible or commentary in Resources and tap Save to
+  device. Import that file later and it comes back in seconds.
+- **Back up your imports with your library.** Back up now lets you tick
+  the imports to save beside the backup. After you restore it, the
+  Backup page offers to bring them back.
 - **Read a highlight without leaving the list.** Tap a highlight in
   Library and the whole passage opens over the list, instead of taking
   you to the reader. Tap Read in context for the chapter around it, and
   Back brings you to the list where you left it.
 - **See the same verses in another Bible.** Tap the Bible's name at the
-  top of that sheet, such as KJV, and pick another you have. Your
-  reading Bible stays as it was. It works for the verses a note is
+  end of that sheet's title, such as KJV, and pick another you have.
+  Your reading Bible stays as it was. It works for the verses a note is
   attached to and for references in notes too.
+- **Swipe to turn the chapter.** Swipe sideways on the text to go to
+  the next or previous chapter. If you'd rather keep to the arrows,
+  turn it off under Reading & display.
+- **Swipe between your lists.** In Library, swipe sideways to move
+  between Notes, Highlights and Bookmarks.
+- **Copy from commentaries and word studies.** Press and hold a word in
+  a commentary, a word study or a footnote to select it, then copy.
 - **Even space between verses.** The gap between verses is now half a
   line at every text size. Small text sat almost a line apart before,
   and large text crowded together.
@@ -26,6 +41,8 @@ the update, with nothing to set up.
   until you tap a verse outside it.
 - **Importing your own ASV works.** It used to be refused as "already
   American Standard Version", even with no ASV on the phone.
+- **The largest text size is one tap.** Tapping the 26 pt mark used to
+  add only 1 pt. Now it sets 26 pt.
 
 ## 1.10.0 (build 69) — 1 December 2026
 

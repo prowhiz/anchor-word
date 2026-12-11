@@ -4,6 +4,50 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
+## 1.12.0 (build 73) — 11 December 2026
+
+If you read with large or small text, the lines now space themselves
+to your size. If you write notes, they look the same while you type as
+when you read them. If you read two panes side by side on a tablet,
+Folio now shows which pane you're using. Everything here comes with
+the update, with nothing to set up.
+
+- **Line spacing that fits your text size.** Lines used to sit the
+  same share of the text apart at every size, so large text spread
+  out. Now they draw closer as the text grows: at Normal, 1.70 at
+  14 pt down to 1.55 at 26 pt, where it was 1.78 at every size. Tight,
+  Normal and Loose are still under Reading & display.
+- **Notes look the same while you write.** Paragraphs stand apart as
+  you type, as they do when you read the note. The cursor on a heading
+  is as tall as its letters, and a new note keeps your line spacing
+  from its first line.
+- **Import notes in any language.** Notes saved as "Unicode" text, as
+  Notepad and Word do for languages such as Twi, now import with every
+  letter intact.
+- **See which pane you're using.** In Folio, a tab on the handle
+  between the panes sticks out from the page you're using, and the
+  rail's buttons act on that pane.
+- **Open a passage beside your place.** In Folio, a verse you pick from
+  Search, Library or a cross reference opens as a sheet over the other
+  pane, and the reader under it stays where it was. Tap Read here to
+  read on from it.
+- **Back works one pane at a time.** Back steps back in the pane you
+  used last, then in the other, before it offers to close. With swipe
+  navigation on Android 14 or later, the pane Back will act on shrinks
+  as you swipe.
+- **Push a pane away to close it.** Drag the handle to either edge and
+  the pane you pushed closes. The Folio button on the rail brings it
+  back as it was.
+- **Both readers have every tool.** The reader on the right can be
+  locked and shows your note pins, and Compare quotes the verse you
+  picked in it. In a narrow pane, tools that don't fit move under a ⋮
+  menu.
+- **Short chapters keep their controls.** Turning onto a chapter that
+  fits the screen brings the reading controls back.
+- **Short lists stay still.** In Library and Search, a list of a few
+  items no longer jumps or flickers when you drag it, and a list ends
+  just past its last item.
+
 ## 1.11.0 (build 72) — 5 December 2026
 
 If you've imported Bibles or commentaries, you can now keep them as

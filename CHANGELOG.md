@@ -4,13 +4,14 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.12.0 (build 73) — 11 December 2026
+## 1.12.0 (build 74) — 12 December 2026
 
 If you read with large or small text, the lines now space themselves
 to your size. If you write notes, they look the same while you type as
 when you read them. If you read two panes side by side on a tablet,
-Folio now shows which pane you're using. Everything here comes with
-the update, with nothing to set up.
+Folio now shows which pane you're using and keeps your Bible in view
+while you write a note. Everything here comes with the update, with
+nothing to set up.
 
 - **Line spacing that fits your text size.** Lines used to sit the
   same share of the text apart at every size, so large text spread
@@ -31,6 +32,14 @@ the update, with nothing to set up.
   Search, Library or a cross reference opens as a sheet over the other
   pane, and the reader under it stays where it was. Tap Read here to
   read on from it.
+- **Your Bible stays in view while you write.** In Folio, a note you
+  open from Library or Search opens over the list, never over the
+  reader beside it. A note you're reading sits as a sheet over its
+  pane, and fills the pane once you write in it. If Back closes a note
+  you wrote in, tap Reopen within 8 seconds to bring it back.
+- **Folio comes back as you left it.** If Android closes the app while
+  it's in the background, both panes and any open note are where you
+  left them when you return.
 - **Back works one pane at a time.** Back steps back in the pane you
   used last, then in the other, before it offers to close. With swipe
   navigation on Android 14 or later, the pane Back will act on shrinks

@@ -4,7 +4,7 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.12.0 (build 75) — 12 December 2026
+## 1.12.0 (build 76) — 13 December 2026
 
 If you read with large or small text, the lines now space themselves
 to your size. If you write notes, they look the same while you type as
@@ -37,21 +37,29 @@ nothing to set up.
   under it stays where it was. A highlight shows in its own colour.
   Tap Read here to read on in the pane you tapped in, and Back takes
   you back to your list where you left it.
-- **Commentary slides out from where you asked.** A commentary, word
-  study or book introduction opens beside the pane you tapped in, and
-  Back closes it from either side.
+- **Sheets open where you asked.** A commentary, word study or book
+  introduction opens beside the pane you tapped in, and Back closes it
+  from either side. A verse link tapped in a note, or a reference in a
+  commentary, opens its passage over that same pane, left or right,
+  and only one of these small sheets is open at a time.
 - **Your Bible stays in view while you write.** In Folio, a note you
   open from Library or Search opens over the list, never over the
   reader beside it, and fills its pane. Links in a note open over the
-  note. Search from a note, and each verse opens over the reader
-  beside it, with Quote and Link to add it to your note. If Back
+  note, on either side. Search from a note opens beside the note, over
+  the reader, and searches the translation you're reading there; each
+  verse has Quote and Link to add it to your note, and Quote copies the
+  words of the translation you were reading, not your default one. A
+  verse typed into the note's Bible button arrives picked, so Into the
+  note is the next tap. If Back
   closes a note you wrote in, tap Reopen within 8 seconds to bring it
   back.
 - **Folio comes back as you left it.** If Android closes the app while
   it's in the background, both panes and any open note are where you
   left them when you return.
 - **Back works one pane at a time.** Back steps back in the pane you
-  used last, then in the other, before it offers to close. With swipe
+  used last, then in the other, before it offers to close. With
+  Library or Search open on the right, Back first returns that side to
+  its reader rather than moving the left one. With swipe
   navigation on Android 14 or later, the pane Back will act on shrinks
   as you swipe.
 - **Push a pane away to close it.** Drag the handle to either edge and

@@ -4,14 +4,15 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.12.0 (build 76) — 13 December 2026
+## 1.12.0 (build 77) — 14 December 2026
 
 If you read with large or small text, the lines now space themselves
 to your size. If you write notes, they look the same while you type as
-when you read them. If you read two panes side by side on a tablet,
-Folio now keeps each pane to itself, shows which pane you're using
-and keeps your Bible in view while you write a note. Everything here comes with the update, with
-nothing to set up.
+when you read them. If you've named your highlight colours, the names
+now show while you highlight. If you read two panes side by side on a
+tablet, Folio now keeps each pane to itself, shows which pane you're
+using and keeps your Bible in view while you write a note. Everything
+here comes with the update, with nothing to set up.
 
 - **Line spacing that fits your text size.** Lines used to sit the
   same share of the text apart at every size, so large text spread
@@ -25,6 +26,16 @@ nothing to set up.
 - **Import notes in any language.** Notes saved as "Unicode" text, as
   Notepad and Word do for languages such as Twi, now import with every
   letter intact.
+- **See your colour names as you highlight.** If you've named your
+  highlight colours, each name now shows in small type under its
+  circle wherever you pick a colour: the verse sheet, highlighting
+  Search results, and Change colour in Library. A colour you haven't
+  named stays a plain circle.
+- **A new quote keeps to itself.** Quoting with the cursor inside an
+  earlier quote used to split that quote in two and leave its
+  reference stranded below. Now the new quote goes after the whole
+  earlier one, and two quotes in a row always have a blank line
+  between them.
 - **Each pane goes its own way.** In Folio, nothing you tap in one
   pane moves the reader in the other. Only linking the two with the
   handle makes them move together.
@@ -53,9 +64,16 @@ nothing to set up.
   note is the next tap. If Back
   closes a note you wrote in, tap Reopen within 8 seconds to bring it
   back.
+- **Passages wait beside your note.** With a note open in Folio, a
+  passage you pick from Search, Library, a bookmark or a cross
+  reference opens over the other pane with a button to put it into
+  the note, and neither reader moves. While you type, the reader
+  beside the note keeps its controls and last verse above the
+  keyboard.
 - **Folio comes back as you left it.** If Android closes the app while
   it's in the background, both panes and any open note are where you
-  left them when you return.
+  left them when you return, including the right reader's chapter,
+  your Search words and the pane you were using.
 - **Back works one pane at a time.** Back steps back in the pane you
   used last, then in the other, before it offers to close. With
   Library or Search open on the right, Back first returns that side to
@@ -66,9 +84,10 @@ nothing to set up.
   the pane you pushed closes. The Folio button on the rail brings it
   back as it was.
 - **Both readers have every tool.** The reader on the right can be
-  locked and shows your note pins, and Compare quotes the verse you
-  picked in it. In a narrow pane, tools that don't fit move under a ⋮
-  menu.
+  locked, shows your note pins and opens their notes over itself, and
+  offers word study in its own translation. Compare quotes the verse
+  you picked in it. In a narrow pane, tools that don't fit move under
+  a ⋮ menu.
 - **Short chapters keep their controls.** Turning onto a chapter that
   fits the screen brings the reading controls back.
 - **Short lists stay still.** In Library and Search, a list of a few

@@ -4,11 +4,12 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.12.0 (build 77) — 14 December 2026
+## 1.12.0 (build 78) — 15 December 2026
 
 If you read with large or small text, the lines now space themselves
-to your size. If you write notes, they look the same while you type as
-when you read them. If you've named your highlight colours, the names
+to your size. If you keep notes, you can now swipe from one to the
+next, a long note opens for writing at once, and notes look the same
+while you type as when you read them. If you've named your highlight colours, the names
 now show while you highlight. If you read two panes side by side on a
 tablet, Folio now keeps each pane to itself, shows which pane you're
 using and keeps your Bible in view while you write a note. Everything
@@ -22,7 +23,17 @@ here comes with the update, with nothing to set up.
 - **Notes look the same while you write.** Paragraphs stand apart as
   you type, as they do when you read the note. The cursor on a heading
   is as tall as its letters, and a new note keeps your line spacing
-  from its first line.
+  from its first line. Links inside a quote stay red, and a note
+  always opens for writing with its styling, where now and then it
+  opened plain.
+- **Swipe from note to note.** While you read a note, swipe sideways
+  to the next or previous note in the list you opened it from, the way
+  you turn a chapter. The top of the note names the one you're turning
+  to. The switch under Reading & display, now called Swipe to turn
+  chapters and notes, turns both off.
+- **Long notes open for writing at once.** Tapping Edit on a note of
+  5,000 words used to freeze the app for about 7 seconds on a tablet.
+  Now it opens in under half a second.
 - **Import notes in any language.** Notes saved as "Unicode" text, as
   Notepad and Word do for languages such as Twi, now import with every
   letter intact.
@@ -63,7 +74,9 @@ here comes with the update, with nothing to set up.
   verse typed into the note's Bible button arrives picked, so Into the
   note is the next tap. If Back
   closes a note you wrote in, tap Reopen within 8 seconds to bring it
-  back.
+  back. When you tap a verse across to quote or link it, the cursor
+  stays in your note to show where it will go, and the keyboard waits
+  until you're done.
 - **Passages wait beside your note.** With a note open in Folio, a
   passage you pick from Search, Library, a bookmark or a cross
   reference opens over the other pane with a button to put it into

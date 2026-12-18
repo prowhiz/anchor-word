@@ -4,7 +4,7 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.12.0 (build 78) — 15 December 2026
+## 1.12.0 (build 79) — 18 December 2026
 
 If you read with large or small text, the lines now space themselves
 to your size. If you keep notes, you can now swipe from one to the
@@ -80,7 +80,8 @@ here comes with the update, with nothing to set up.
 - **Passages wait beside your note.** With a note open in Folio, a
   passage you pick from Search, Library, a bookmark or a cross
   reference opens over the other pane with a button to put it into
-  the note, and neither reader moves. While you type, the reader
+  the note, and neither reader moves. Tap more verses on that passage
+  to quote or link several at once. While you type, the reader
   beside the note keeps its controls and last verse above the
   keyboard.
 - **Folio comes back as you left it.** If Android closes the app while

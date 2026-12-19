@@ -4,7 +4,7 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
-## 1.12.0 (build 79) — 18 December 2026
+## 1.12.0 (build 80) — 18 December 2026
 
 If you read with large or small text, the lines now space themselves
 to your size. If you keep notes, you can now swipe from one to the
@@ -107,6 +107,9 @@ here comes with the update, with nothing to set up.
 - **Short lists stay still.** In Library and Search, a list of a few
   items no longer jumps or flickers when you drag it, and a list ends
   just past its last item.
+- **Tapping in a note no longer closes the app.** On some Samsung
+  phones with Android 13, tapping or pressing in a note you were
+  writing closed the app. Now the cursor goes where you tap.
 
 ## 1.11.0 (build 72) — 5 December 2026
 

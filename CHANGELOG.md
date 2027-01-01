@@ -4,6 +4,65 @@ What changed in each release of Anchor Word, newest first. The heading is the
 version and build number exactly as **Settings → About** shows them, which is
 what to quote when something is wrong.
 
+## 1.13.0 (build 81) — 1 January 2027
+
+If you keep more than one place in the Bible, such as a reading plan
+or family devotions, you can now give each its own named bookmark. If
+you write notes, a quote can catch up when you change its reference,
+and list items can be moved up and down. If you read on a tablet, a
+commentary can now sit beside your Bible in Folio. Everything here
+comes with the update, with nothing to set up. Commentaries imported
+before it need importing again to lose stray codes like &ldquo;.
+
+- **Keep several places with named bookmarks.** Name a bookmark
+  Morning, Evening, Family or anything you like, up to six, each with
+  its own ribbon colour. Each name can hold up to four places, so a
+  plan that reads the Old and New Testament each day keeps both. They
+  are listed first under Bookmarks in Library.
+- **Bookmark a verse from its sheet.** Tap the bookmark beside the
+  close button on a verse's sheet to mark that verse. On a short
+  chapter you used to be able to mark only its last verse. Tap the
+  filled bookmark again to move a named bookmark there, start a new
+  one or remove it.
+- **Read a commentary beside your Bible.** In Folio on a tablet, a
+  reader's translation menu now has Bibles and Commentaries tabs.
+  Pick a commentary and its notes show beside the Bible. Linked with
+  the handle, the note on the verse you're reading comes alongside
+  it, and reading the notes down leads the Bible with them.
+- **Update a quote when you change its reference.** Change a quote's
+  reference in a note from Psalm 23:1 to 23:1-4 and an Update quote
+  button offers verses 2 to 4. Changing the translation, (KJV) to
+  (WEB), brings that translation's words if you have it. Words you
+  changed in the quote stay as you wrote them.
+- **Move list items up and down.** With the cursor in a list item
+  while you write, Move item arrows show above the formatting bar.
+  The item takes its sub-items and tick with it, and numbers follow.
+- **Every highlight colour shows its name.** The colours are now a row
+  of labelled pills you can scroll. Edit names at the end of the row
+  names them, or hold a colour to rename it. Sage is now called
+  Green.
+- **Back returns to where you started reading on.** After turning
+  from Psalm 69 to 72 with the arrows or a swipe, one press of Back
+  takes you to Psalm 69, where it used to take you to the place
+  before it.
+- **Lock short chapters too.** On a chapter that fits the screen, the
+  lock now sits beside the bookmark, and a swipe while locked names
+  the chapter it turns to.
+- **Verse ranges link whole with any dash.** "Psalm 121:7–8" typed
+  with a long dash used to link only verse 7. Now it links both, as a
+  short dash does.
+- **Moving a note keeps its place.** Moving a note to another folder
+  no longer counts as editing it, so it stays where it was in a list
+  sorted by last edited.
+- **Commentaries show their quote marks.** Some imported commentaries
+  showed codes like &ldquo; and &mdash; in place of quote marks and
+  dashes. Import the commentary again to see them right.
+- **Back no longer closes the app on OnePlus and OPPO phones.** On
+  Android 14, pressing Back went straight to the home screen from
+  anywhere, even with a note or sheet open. Now Back closes what's open
+  first, and asks "Press back again to close" before it leaves. In
+  Folio, the rail's Folio button shows which pane Back will act on.
+
 ## 1.12.0 (build 80) — 18 December 2026
 
 If you read with large or small text, the lines now space themselves
